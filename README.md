@@ -23,6 +23,14 @@ I build applications for extracting structured data, finding relevant results, a
 - **[AI Voyage Estimation & Decision System](https://github.com/soulrahulrk/AI-Voyage-Estimation-Decision-System)** — Estimates voyage costs, profitability, and risk using configurable rules and manual fallbacks. `Python` `FastAPI`
 - **[Deskly](https://github.com/soulrahulrk/deskly)** — A help desk with ticket queues, role-based access, support analytics, and an audit log. `TypeScript` `Next.js` `Prisma`
 
+## LeetCode journey
+
+This snapshot captures **1,225 problems solved**, including **238 hard problems**, with **308 active days** and a longest streak of **80 days**.
+
+[![LeetCode profile snapshot showing 1,225 solved problems, badges, and the activity calendar](assets/leetcode-journey.png)](https://leetcode.com/u/j5Fa0igpi6/)
+
+[View my LeetCode profile](https://leetcode.com/u/j5Fa0igpi6/)
+
 ## Experience
 
 - **Data Science Intern · Grades Global** (Jul–Aug 2024) — Built forecasting models, worked on a data pipeline that processed over 500,000 records, and built Power BI dashboards that tracked over 40 KPIs.
