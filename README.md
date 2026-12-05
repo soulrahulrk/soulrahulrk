@@ -1,13 +1,34 @@
 ![Rahul Kadyan, AI Developer](assets/github-profile-banner.webp)
 
 <p align="center">
-  <strong>Applied machine learning · LLM applications · Python APIs</strong><br>
-  Panipat, India · <a href="https://www.linkedin.com/in/rahul-kadyan/">LinkedIn</a> · <a href="https://leetcode.com/u/j5Fa0igpi6/">LeetCode</a>
+  <strong>LLM fine-tuning · Retrieval-augmented generation · Python backends</strong><br>
+  Panipat, India · <strong>+91 70158 78441</strong> · <a href="mailto:rahulkadyan08@gmail.com">Email</a><br>
+  <a href="https://portfoliork-gamma.vercel.app/">Portfolio</a> · <a href="https://github.com/soulrahulrk?tab=repositories">GitHub repositories</a> · <a href="https://www.linkedin.com/in/rahul-kadyan/">LinkedIn</a> · <a href="https://leetcode.com/u/j5Fa0igpi6/">LeetCode</a>
 </p>
 
-I build applications for extracting structured data, finding relevant results, and making predictions. My work spans LLM workflows, model evaluation, and the tools people use to interact with them.
+I'm an AI developer and a **Business Research Associate at CivicMinds**, where I build LLM applications, retrieval-augmented generation (RAG) pipelines, and backend services.
 
-## Selected projects
+## Top AI projects
+
+### 1. [Qwen3-8B LLM Fine-Tuning Pipeline](https://github.com/soulrahulrk/model-finetune)
+
+Prepared and augmented multilingual training data for QLoRA fine-tuning of Qwen3-8B. The pipeline includes evaluation scripts, GGUF export, and vLLM serving configuration.
+
+`Python` `QLoRA` `Unsloth` `Hugging Face` `vLLM`
+
+### 2. [Jack — RAG-Powered AI Assistant](https://github.com/soulrahulrk/jack-scifi-bot)
+
+Built a local sci-fi assistant that retrieves from about **3,600 titles** and **18,000 semantic chunks**. It uses FAISS retrieval, domain guardrails, conversation memory, and context compression.
+
+`Python` `FAISS` `Phi-3.5-mini` `Sentence Transformers`
+
+### 3. [AI-Powered CSV Importer — GrowEasy CRM](https://github.com/soulrahulrk/ai-csv-importer)
+
+Maps lead CSVs into a CRM schema with interchangeable OpenAI, Gemini, Claude, and mock providers. It handles concurrent batches, retries, and live progress, with **58 documented tests**.
+
+`TypeScript` `Next.js` `Express` `Docker`
+
+## More projects
 
 <p align="center">
   <a href="https://github.com/soulrahulrk/ai-csv-importer"><img width="48%" alt="AI CSV Importer upload screen" src="https://raw.githubusercontent.com/soulrahulrk/ai-csv-importer/main/docs/screenshots/01-upload-empty-state.png"></a>
@@ -16,7 +37,6 @@ I build applications for extracting structured data, finding relevant results, a
   <a href="https://github.com/soulrahulrk/ai-csv-importer">AI CSV Importer</a> · <a href="https://github.com/soulrahulrk/deskly">Deskly</a>
 </p>
 
-- **[AI CSV Importer](https://github.com/soulrahulrk/ai-csv-importer)** — Uses an LLM to map lead exports into a CRM schema, with a preview, live progress, and a mock provider for local runs. `TypeScript` `Next.js` `Express`
 - **[SHL Assessment Recommender](https://github.com/soulrahulrk/shl-recommendation-engine-Description-SHL-Assessment-Recommendation-Engine)** — Matches job descriptions to assessments with semantic search and LLM re-ranking, measured using Recall@10. `Python` `sentence-transformers` `FastAPI`
 - **[IPL Prediction](https://github.com/soulrahulrk/ipl-prediction)** — Projects innings totals and win probabilities from ball-by-ball cricket data, with uncertainty estimates and documented evaluation. `CatBoost` `PyTorch` `Flask`
 - **[College Placement Intelligence](https://github.com/soulrahulrk/college-placement-intelligence)** — Prototypes student eligibility scoring and company matching, with explanations for placement officers. `Python` `Streamlit` `Pydantic`
@@ -33,15 +53,16 @@ This snapshot captures **1,225 problems solved**, including **238 hard problems*
 
 ## Experience
 
-- **Data Science Intern · Grades Global** (Jul–Aug 2024) — Built forecasting models, worked on a data pipeline that processed over 500,000 records, and built Power BI dashboards that tracked over 40 KPIs.
-- **Machine Learning Intern · Imarticus Learning** (Jul–Aug 2023) — Developed a customer churn model, built CI/CD pipelines for ML models, and presented findings through data visualizations.
+- **Business Research Associate · CivicMinds** (Oct 2026–Present) — Build LLM applications, RAG pipelines, and agent workflows with LangChain, LangGraph, FastAPI, and vector databases.
+- **Python Developer · 99MarketingServices** (May–Oct 2026) — Built Python backend services, REST APIs, automation workflows, and database integrations.
+- **AI Engineer Intern · Wooplix Technology** (Jul–Sep 2023 and Jul–Sep 2024) — Worked on ML models, RAG pipelines, semantic search, evaluation, and API integration.
 
 ## Skills
 
+- **LLMs and retrieval:** QLoRA, LangChain, LangGraph, semantic search, FAISS, ChromaDB
 - **Languages and data:** Python, SQL, TypeScript, pandas, NumPy, PostgreSQL
-- **AI and ML:** scikit-learn, TensorFlow, LangChain, LangGraph, semantic search, ChromaDB
-- **Applications and deployment:** FastAPI, Streamlit, Next.js, Docker, Git, Power BI
+- **Applications and deployment:** FastAPI, Streamlit, Next.js, Docker, Hugging Face, vLLM
 
 ## Education
 
-**Panipat Institute of Engineering and Technology** · B.Tech in Computer Science (AI & ML)
+**Panipat Institute of Engineering and Technology** · B.Tech in Computer Science (AI & ML), 2022–2026
