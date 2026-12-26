@@ -10,6 +10,19 @@
 
 I’m Rahul, an AI engineer in Panipat, India. As a **Business Research Associate at CivicMinds**, I build retrieval pipelines and automate research tasks with LangGraph, LangChain and FastAPI.
 
+## Apps you can use
+
+| App | What you can do |
+| --- | --- |
+| [Signal check](https://rahul-live-tools.vercel.app/sms/) | Check a redacted text for spam and inspect the terms behind its score. |
+| [Day ahead](https://rahul-live-tools.vercel.app/demand/) | Forecast the next daily count and compare recent errors across three methods. |
+| [Innings](https://rahul-live-tools.vercel.app/ipl/) | Project an IPL score from the current over, runs and wickets. |
+| [Lead mapper](https://rahul-live-tools.vercel.app/csv/) | Clean a CSV, correct column mappings and export contacts. |
+| [Deskly](https://rahul-live-tools.vercel.app/deskly/) | Track support tickets in a private browser workspace. |
+| [Jobfind](https://rahul-live-tools.vercel.app/jobs/) | Compare skills with a job posting and track applications. |
+
+[Backend, tests and setup](https://github.com/soulrahulrk/rahul-live-tools) · [Colab training and baseline comparisons](https://github.com/soulrahulrk/rahul-live-tools/blob/main/EVALUATION.md)
+
 ## Selected projects
 
 | Project | What it does | Explore |
@@ -19,7 +32,7 @@ I’m Rahul, an AI engineer in Panipat, India. As a **Business Research Associat
 | **Qwen3-8B Fine-Tuning** | Prepares Hindi, English and Hinglish data for QLoRA training, evaluates the model and exports it for local use. | [Code](https://github.com/soulrahulrk/model-finetune) · [Design](https://portfoliork-gamma.vercel.app/projects/qwen3-fine-tuning) |
 | **Jack** | Answers sci-fi questions locally using FAISS to search roughly 18,000 passages from 3,600 titles. | [Code](https://github.com/soulrahulrk/jack-scifi-bot) · [Design](https://portfoliork-gamma.vercel.app/projects/jack-rag-assistant) |
 
-[Explore all eight case studies →](https://portfoliork-gamma.vercel.app/projects)
+[Explore all case studies →](https://portfoliork-gamma.vercel.app/projects)
 
 ## Tools I use
 
