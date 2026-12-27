@@ -14,8 +14,7 @@ I’m Rahul, an AI engineer in Panipat, India. As a **Business Research Associat
 
 | App | What you can do |
 | --- | --- |
-| [Signal check](https://rahul-live-tools.vercel.app/sms/) | Check a redacted text for spam and inspect the terms behind its score. |
-| [Day ahead](https://rahul-live-tools.vercel.app/demand/) | Forecast the next daily count and compare recent errors across three methods. |
+| [Issue Radar](https://rahul-live-tools.vercel.app/radar/) | Compare GitHub issues using a trained ranker and BM25, inspect evidence and export decisions. [Colab results](https://github.com/soulrahulrk/rahul-live-tools/blob/main/RADAR.md) |
 | [Innings](https://rahul-live-tools.vercel.app/ipl/) | Project an IPL score from the current over, runs and wickets. |
 | [Lead mapper](https://rahul-live-tools.vercel.app/csv/) | Clean a CSV, correct column mappings and export contacts. |
 | [Deskly](https://rahul-live-tools.vercel.app/deskly/) | Track support tickets in a private browser workspace. |
