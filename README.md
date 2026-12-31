@@ -14,22 +14,23 @@ I’m Rahul, an AI engineer in Panipat, India. As a **Business Research Associat
 
 | App | What you can do |
 | --- | --- |
-| [Issue Radar](https://rahul-live-tools.vercel.app/radar/) | Compare GitHub issues using a trained ranker and BM25, inspect evidence and export decisions. [Colab results](https://github.com/soulrahulrk/rahul-live-tools/blob/main/RADAR.md) |
-| [Innings](https://rahul-live-tools.vercel.app/ipl/) | Project an IPL score from the current over, runs and wickets. |
-| [Lead mapper](https://rahul-live-tools.vercel.app/csv/) | Clean a CSV, correct column mappings and export contacts. |
-| [Deskly](https://rahul-live-tools.vercel.app/deskly/) | Track support tickets in a private browser workspace. |
-| [Jobfind](https://rahul-live-tools.vercel.app/jobs/) | Compare skills with a job posting and track applications. |
+| [SHL Assessment Recommender](https://shl-finder-rk.vercel.app/) | Search 377 assessments with MiniLM and keywords. FLAN-T5 reranks the shortlist on the server. [Code](https://github.com/soulrahulrk/shl-recommendation-engine-Description-SHL-Assessment-Recommendation-Engine) · [API](https://shl-finder-rk.vercel.app/docs) |
+| [Voyage Planner](https://voyage-planner-rk.vercel.app/) | Trace sea distances to their sources and compare fuel, costs and profit on 18 routes. [Code](https://github.com/soulrahulrk/AI-Voyage-Estimation-Decision-System) · [API](https://voyage-planner-rk.vercel.app/docs) |
+| [Issue Radar](https://rahul-live-tools.vercel.app/radar/) | Compare GitHub issues using a trained ranker and BM25, inspect evidence and filter saved reviews. [Colab results](https://github.com/soulrahulrk/rahul-live-tools/blob/main/RADAR.md) |
+| [Innings](https://rahul-live-tools.vercel.app/ipl/) | Estimate a first-innings total or chase odds and compare forecasts. |
+| [Lead mapper](https://rahul-live-tools.vercel.app/csv/) | Review invoices, search documents and export filtered contacts. |
+| [Deskly](https://rahul-live-tools.vercel.app/deskly/) | Filter support tickets by status and find overdue reviews. |
+| [Jobfind](https://rahul-live-tools.vercel.app/jobs/) | Compare a job posting with your skills, export interview prompts and track applications. |
 
-[Backend, tests and setup](https://github.com/soulrahulrk/rahul-live-tools) · [Colab training and baseline comparisons](https://github.com/soulrahulrk/rahul-live-tools/blob/main/EVALUATION.md)
+[Source and tests for the five live tools](https://github.com/soulrahulrk/rahul-live-tools) · [Colab training and baseline comparisons](https://github.com/soulrahulrk/rahul-live-tools/blob/main/EVALUATION.md)
 
-## Selected projects
+## Interactive browser demos
 
-| Project | What it does | Explore |
+| Demo | What to try | Source |
 | --- | --- | --- |
-| **SHL Assessment Recommender** | Finds assessments for a job description using semantic search, then re-ranks the results with a language model. | [Code](https://github.com/soulrahulrk/shl-recommendation-engine-Description-SHL-Assessment-Recommendation-Engine) · [Design](https://portfoliork-gamma.vercel.app/projects/recommendation-engine) |
-| **College Placement Intelligence** | Checks eligibility and explains how grades and skills affect student–company matches. | [Code](https://github.com/soulrahulrk/college-placement-intelligence) · [Design](https://portfoliork-gamma.vercel.app/projects/placement-llm) |
-| **Qwen3-8B Fine-Tuning** | Prepares Hindi, English and Hinglish data for QLoRA training, evaluates the model and exports it for local use. | [Code](https://github.com/soulrahulrk/model-finetune) · [Design](https://portfoliork-gamma.vercel.app/projects/qwen3-fine-tuning) |
-| **Jack** | Answers sci-fi questions locally using FAISS to search roughly 18,000 passages from 3,600 titles. | [Code](https://github.com/soulrahulrk/jack-scifi-bot) · [Design](https://portfoliork-gamma.vercel.app/projects/jack-rag-assistant) |
+| [Placement Intelligence](https://portfoliork-gamma.vercel.app/demos/placement-llm.html) | Compare eligibility and skills gaps across 12 sample roles. | [Code](https://github.com/soulrahulrk/college-placement-intelligence) |
+| [Qwen3-8B Fine-Tuning](https://portfoliork-gamma.vercel.app/demos/qwen3-fine-tuning.html) | Compare observations from a multilingual QLoRA run and export the training log. | [Code](https://github.com/soulrahulrk/model-finetune) |
+| [Jack](https://portfoliork-gamma.vercel.app/demos/jack-rag-assistant.html) | Find films by theme and build a watchlist from 18 curated titles. | [Full retrieval assistant](https://github.com/soulrahulrk/jack-scifi-bot) |
 
 [Explore all case studies →](https://portfoliork-gamma.vercel.app/projects)
 
